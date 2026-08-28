@@ -34,7 +34,16 @@ We propose a cluster-period randomized crossover experiment (balanced order, res
 ================================================================
 [x] endorsement：新账号首投 cs.AI 已收到背书（2026-08-27 邮件，help@arxiv.org）
 [x] PwC 发表审批：已确认（2026-08-27 用户确认可发表）；署名单位含 PwC China AI Center
-[ ] 在 arXiv 后台上传 arxiv-submit-v28.tar.gz（解压即编译）← 当前待做
-[ ] 首次提交可能进 1–3 天人工审核
-[ ] 拿到 ID 后，后续修订用 replace（v1→v2），不要新发
+[x] 在 arXiv 后台上传 arxiv-submit-v28.tar.gz（解压即编译）— 已完成（2026-08-27 提交）
+[x] 首次提交人工审核 — 已通过，2026-08-28 公告 v1
+[ ] 后续修订用 replace（v1→v2），不要新发 ← ID 已拿到：arXiv:2608.27086
+
+================================================================
+已公告记录
+================================================================
+- arXiv ID：2608.27086（公开页 https://arxiv.org/abs/2608.27086）
+- 版本：v1（2026-08-27 13:09 UTC 公告）
+- DOI：10.48550/arXiv.2608.27086（arXiv 端 DataCite 注册 pending，通常数日内生效）
+- 提交页链接已加至 README 徽章；Obsidian 笔记「11-可扩展Agentic-Runtime与可管理性展示总览.md」已加发表区块
+- 本地源码包：arxiv-submit-v28.tar.gz（main.tex + references.bib + 1-7.png，解压即编译）
 ================================================================
