@@ -2,6 +2,8 @@
 
 # Agentic Scaling Architecture
 
+[![arXiv](https://img.shields.io/badge/arXiv-2608.27086-b31b1b.svg)](https://arxiv.org/abs/2608.27086)
+
 一个 agentic runtime 的三层参考架构研究 —— **Scaffold · Harness · Skills**，
 核心主张：agent 的**逻辑可扩展性**与**物理可扩展性**可以正交解耦，解耦点是层间的显式契约。
 
