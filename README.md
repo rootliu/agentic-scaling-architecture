@@ -1,4 +1,4 @@
-> 最新修订：**v29**。见 [修订与证据记录](academy/agentic-runtime-preprint/V29_REVIEW.md)、[PDF](academy/agentic-runtime-preprint/output/pdf/Scalable_Manageable_Agentic_Runtime_Preprint_v29.pdf) 与 [有限契约参考实现](academy/agentic-runtime-preprint/artifact_v29/README.md)。已有 arXiv：2608.27086；本轮 replacement 尚未提交。
+> 最新 GitHub 论文修订为 **v31**。[论文 PDF](academy/agentic-runtime-preprint/manuscript-v31/agentic-runtime-v31.pdf) · [正文及 §5.2](academy/agentic-runtime-preprint/manuscript-v31/source/main.tex) · [表 6 工具清单](academy/agentic-runtime-preprint/manuscript-v31/source/tool-catalogue.tex) · [arXiv 公开记录](https://arxiv.org/abs/2608.27086)
 
 # Agentic Scaling Architecture
 

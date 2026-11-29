@@ -1,0 +1,405 @@
+\begin{thebibliography}{10}
+
+\bibitem{anand2026aeval}
+Tejas~Singh Anand, Yuet Ying~Christina Wang, Wanting Jiang, Steve Masson, Tian
+  Zheng, and Bingjie Zhou.
+\newblock Aeval: From anecdotal to deterministic testing for agentic skill
+  workflows.
+\newblock {\em arXiv preprint arXiv:2607.16345}, 2026.
+
+\bibitem{anderson1972reference}
+James~P. Anderson.
+\newblock Computer security technology planning study.
+\newblock Technical Report ESD-TR-73-51, Volume II, Electronic Systems
+  Division, Air Force Systems Command, 1972.
+
+\bibitem{apodex2026}
+{Apodex Team}.
+\newblock Apodex 1.1: Scaling agentic intelligence for complex work.
+\newblock arXiv:2608.23283v1, 2026.
+
+\bibitem{badhe2026skillsecurity}
+Sanket Badhe and Priyanka Tiwari.
+\newblock Agent skill security: Threat models, attacks, defenses, and
+  evaluation.
+\newblock {\em arXiv preprint arXiv:2607.13987}, 2026.
+
+\bibitem{barbaste2026anatomy}
+Paul Barbaste, Tristan Darrigol, Germain Vu, and Tom Wiltberger.
+\newblock Harness engineering: Anatomy, architecture, and evolution of coding
+  agents -- a source-code study of eleven systems.
+\newblock arXiv:2609.00006v1, \url{https://arxiv.org/abs/2609.00006v1}, 2026.
+
+\bibitem{aws2026hybrid}
+Robert Belson, Aditya Lolla, and Chris Smith.
+\newblock Architecting distributed agentic ai workloads across aws hybrid cloud
+  services.
+\newblock AWS Infrastructure and Sustainability Blog, 2026.
+
+\bibitem{busch2026ctx}
+Matthias Busch, Marius Tacke, Roland~C. Aydin, Christian Feiler, and
+  Christian~J. Cyron.
+\newblock {CTXAgent}: Self-controlled context management of {LLM} agents.
+\newblock arXiv:2610.34425v1, \url{https://arxiv.org/abs/2610.34425v1}, 2026.
+
+\bibitem{conway1968committees}
+Melvin~E. Conway.
+\newblock How do committees invent?
+\newblock {\em Datamation}, 14(4):28--31, April 1968.
+
+\bibitem{cover2006elements}
+Thomas~M. Cover and Joy~A. Thomas.
+\newblock {\em Elements of Information Theory}.
+\newblock Wiley-Interscience, 2 edition, 2006.
+
+\bibitem{dean2013tail}
+Jeffrey Dean and Luiz~Andre Barroso.
+\newblock The tail at scale.
+\newblock {\em Communications of the ACM}, 56(2):74--80, 2013.
+
+\bibitem{dong2026deltabox}
+Yunpeng Dong, Jingkai He, Shiqi Liu, Yuze Hou, Dong Du, Zhonghu Xu, Si~Yu,
+  Baochuan Yang, Yubin Xia, and Haibo Chen.
+\newblock Deltabox: Scaling stateful ai agents with millisecond-level sandbox
+  checkpoint/rollback.
+\newblock {\em arXiv preprint arXiv:2605.22781}, 2026.
+
+\bibitem{envoyRouter}
+{Envoy Project Authors}.
+\newblock Http router filter.
+\newblock
+  \url{https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/router_filter.html},
+  2026.
+
+\bibitem{fan2026skillware}
+Haodi Fan and Zucong Lan.
+\newblock Skillware: A software ontology and engineering lifecycle for
+  persistent behavioral artifacts.
+\newblock {\em arXiv preprint arXiv:2607.18970}, 2026.
+
+\bibitem{fan2026components}
+Run-Ze Fan, Zihao Zhang, Simin Ma, Yebowen Hu, Shouju Wang, Kaiqiang Song, Fei
+  Liu, Hamed Zamani, and Xiaoyang Wang.
+\newblock An empirical study of harness design for coding agents.
+\newblock arXiv:2609.20804v1, \url{https://arxiv.org/abs/2609.20804v1}, 2026.
+
+\bibitem{firecrackerSnapshots}
+{Firecracker Project}.
+\newblock Snapshotting support.
+\newblock
+  \url{https://github.com/firecracker-microvm/firecracker/blob/main/docs/snapshotting/snapshot-support.md}.
+\newblock Accessed 29 November 2026.
+
+\bibitem{goguen1982noninterference}
+Joseph~A. Goguen and Jos{\'e} Meseguer.
+\newblock Security policies and security models.
+\newblock In {\em Proceedings of the 1982 IEEE Symposium on Security and
+  Privacy}, pages 11--20, 1982.
+
+\bibitem{gu2026systemscaling}
+Shangding Gu.
+\newblock From model scaling to system scaling: Scaling the harness in agentic
+  ai.
+\newblock {\em arXiv preprint arXiv:2605.26112}, 2026.
+
+\bibitem{he2026disclosure}
+Yifeng He, Yinzhe Zhao, Jicheng Wang, and Hao Chen.
+\newblock Is progressive disclosure all you need for long-context agents?
+\newblock {\em arXiv preprint arXiv:2607.17598}, 2026.
+
+\bibitem{hsu2026grace}
+Dan~C. Hsu and Luke Lu.
+\newblock Scoped verification for reliable long-horizon agentic context
+  evolution under distribution shift.
+\newblock {\em arXiv preprint arXiv:2607.09175}, 2026.
+
+\bibitem{huang2026memoharness}
+Yue Huang, Wenjie Wang, Han Bao, Yuchen Ma, Xiaonan Luo, Yi~Nian, Haomin
+  Zhuang, Zheyuan Liu, Yue Zhao, and Xiangliang Zhang.
+\newblock Memoharness: Agent harnesses that learn from experience.
+\newblock {\em arXiv preprint arXiv:2607.14159}, 2026.
+
+\bibitem{ibm2006autonomic}
+{IBM Corporation}.
+\newblock An architectural blueprint for autonomic computing.
+\newblock Technical report, IBM, 2006.
+
+\bibitem{iso25010}
+{International Organization for Standardization and International
+  Electrotechnical Commission}.
+\newblock Systems and software engineering---systems and software quality
+  requirements and evaluation (square)---product quality model.
+\newblock International Standard ISO/IEC 25010:2023, ISO and IEC, 2023.
+
+\bibitem{jones2014crossover}
+Byron Jones and Michael~G. Kenward.
+\newblock {\em Design and Analysis of Cross-Over Trials}.
+\newblock Chapman and Hall/CRC, 2014.
+
+\bibitem{karten2026prime}
+Seth Karten, Alex~L. Zhang, Kevin Thomas, Sebastian M{\"u}ller, Elie Bakouch,
+  Daniel Auras, Mika Senghaas, Fares Obeid, Konstantin Dunas, Johannes
+  Hagemann, and Sami Jaghouar.
+\newblock Prime agent: A self-improving rlm harness.
+\newblock arXiv:2608.23552v1, 2026.
+
+\bibitem{kephart2003autonomic}
+Jeffrey~O. Kephart and David~M. Chess.
+\newblock The vision of autonomic computing.
+\newblock {\em Computer}, 36(1):41--50, 2003.
+
+\bibitem{kleinrock1975queueing}
+Leonard Kleinrock.
+\newblock {\em Queueing Systems, Volume 1: Theory}.
+\newblock John Wiley and Sons, New York, 1975.
+
+\bibitem{kreutz2015sdn}
+Diego Kreutz, Fernando M.~V. Ramos, Paulo~E. Verissimo, Christian~E.
+  Rothenberg, Siamak Azodolmolky, and Steve Uhlig.
+\newblock Software-defined networking: A comprehensive survey.
+\newblock {\em Proceedings of the IEEE}, 103(1):14--76, 2015.
+
+\bibitem{k8sAgentSandbox}
+{Kubernetes Agent Sandbox Contributors}.
+\newblock Agent sandbox: Isolated stateful workloads and warm pools.
+\newblock \url{https://github.com/kubernetes-sigs/agent-sandbox}, 2026.
+
+\bibitem{langgraphPersistence}
+{LangChain}.
+\newblock {LangGraph} persistence.
+\newblock \url{https://docs.langchain.com/oss/python/langgraph/persistence}.
+\newblock Accessed 29 November 2026.
+
+\bibitem{lee2026summaries}
+Hoyoung Lee, Suhwan Park, Seunghan Lee, Jun Seo, Jaehoon Lee, Sungdong Yoo,
+  Minjae Kim, CheolWon Na, Zhangyang Wang, Zach Golkhou, Minkyu Kim, Sotirios
+  Sabanis, Alejandro Lopez-Lira, Dhagash Mehta, Soonyoung Lee, Chanyeol Choi,
+  Wonbin Ahn, and Yongjae Lee.
+\newblock Information loss and distortion in llm-based data compression.
+\newblock {\em arXiv preprint arXiv:2606.29251}, 2026.
+
+\bibitem{levin1975hydra}
+Roy Levin, Ellis~S. Cohen, William~M. Corwin, Fred~J. Pollack, and William~A.
+  Wulf.
+\newblock Policy/mechanism separation in hydra.
+\newblock In {\em Proceedings of the Fifth ACM Symposium on Operating Systems
+  Principles}, pages 132--140, 1975.
+
+\bibitem{li2026heragent}
+Xiang Li, Siyu Lu, Federica Sarro, Claire Le~Goues, and He~Ye.
+\newblock {HerAgent}: A block-level checkpointing harness for coding-agent
+  environment setup.
+\newblock arXiv:2611.18443v1, \url{https://arxiv.org/abs/2611.18443v1}, 2026.
+
+\bibitem{lin2026wml}
+Zibin Lin, Shengli Zhang, Taotao Wang, Yihan Xia, Deen Ma, and Guofu Liao.
+\newblock Workflow-localized mechanism learning: Attribution-guided repair and
+  knowledge reuse for structured agent skills.
+\newblock {\em arXiv preprint arXiv:2607.20999}, 2026.
+
+\bibitem{agenticcoding2026wild}
+Banruo Liu, Haoran Qiu, Íñigo Goiri, Rodrigo Fonseca, Ricardo Bianchini, and
+  Esha Choukse.
+\newblock Agentic coding in the wild: Characterizing github copilot traces at
+  production scale.
+\newblock {\em arXiv preprint arXiv:2608.00101}, 2026.
+
+\bibitem{luo2026gsme}
+Xiaotian Luo, Fengxingyu Wang, Chuanrui Hu, Dizhan Xue, and Yafeng Deng.
+\newblock Self-evolving agent harnesses via gated semantic quality-diversity.
+\newblock {\em arXiv preprint arXiv:2607.13683}, 2026.
+\newblock Version 2, 2026-07-30.
+
+\bibitem{lyu2026coagent}
+Hongtao Lyu, Dingyan Zhang, Mingyu Wu, Xingda Wei, and Haibo Chen.
+\newblock Coagent: Concurrency control for multi-agent systems.
+\newblock {\em arXiv preprint arXiv:2606.15376}, 2026.
+
+\bibitem{mars2011bubbleup}
+Jason Mars and Lingjia Tang.
+\newblock Bubble-up: Increasing utilization in modern warehouse scale computers
+  via sensible co-locations.
+\newblock In {\em Proceedings of the 44th Annual IEEE/ACM International
+  Symposium on Microarchitecture}, pages 248--259, 2011.
+
+\bibitem{miller2003capability}
+Mark~S. Miller, Ka-Ping Yee, and Jonathan~S. Shapiro.
+\newblock Capability myths demolished.
+\newblock Technical Report SRL2003-02, Johns Hopkins University Systems
+  Research Laboratory, 2003.
+
+\bibitem{neohorse2026}
+{NeoHorse Team}.
+\newblock Neohorse-1: Towards recursive self-improvement via agentic
+  post-training with routing harness.
+\newblock arXiv:2609.08183v1, 2026.
+
+\bibitem{ning2026codeharness}
+Xuying Ning, Katherine Tieu, Dongqi Fu, Tianxin Wei, Zihao Li, Yuanchen Bei,
+  Jiaru Zou, Mengting Ai, et~al.
+\newblock Code as agent harness: Toward executable, verifiable, and stateful
+  agent systems.
+\newblock {\em arXiv preprint arXiv:2605.18747}, 2026.
+
+\bibitem{opensandboxRuntime}
+{OpenSandbox Contributors}.
+\newblock {OpenSandbox}: Sandbox lifecycle and execution interfaces.
+\newblock \url{https://github.com/opensandbox-group/OpenSandbox}, 2026.
+
+\bibitem{parnas1972criteria}
+David~L. Parnas.
+\newblock On the criteria to be used in decomposing systems into modules.
+\newblock {\em Communications of the ACM}, 15(12):1053--1058, 1972.
+
+\bibitem{peilivanidis2026equip}
+Vladimiros Peilivanidis.
+\newblock Don't prompt your agents. equip them: Skillware as a modular standard
+  for sovereign, auditable, and deterministic capability execution for logical
+  systems.
+\newblock arXiv:2611.07652v1, 2026.
+
+\bibitem{piaggio2012noninferiority}
+Gilda Piaggio, Diana~R. Elbourne, Stuart~J. Pocock, Stephen J.~W. Evans,
+  Douglas~G. Altman, and the CONSORT~Group.
+\newblock Reporting of noninferiority and equivalence randomized trials.
+\newblock {\em JAMA}, 308(24):2594--2604, 2012.
+
+\bibitem{ren2026autoresearch}
+Yiming Ren, Xiang Liu, Qumeng Sun, Xiao Zhang, Jiahao Li, Haoyang Zhang, and
+  Junjie Wang.
+\newblock Autoresearch: Insight in, hallucination out.
+\newblock arXiv:2608.17906v1, 2026.
+
+\bibitem{rombaut2026scaffold}
+Benjamin Rombaut.
+\newblock Inside the scaffold: A source-code taxonomy of coding agent
+  architectures.
+\newblock arXiv:2604.03515v1, \url{https://arxiv.org/abs/2604.03515v1}, 2026.
+
+\bibitem{saltzer1975protection}
+Jerome~H. Saltzer and Michael~D. Schroeder.
+\newblock The protection of information in computer systems.
+\newblock {\em Proceedings of the IEEE}, 63(9):1278--1308, 1975.
+
+\bibitem{schuirmann1987tost}
+Donald~J. Schuirmann.
+\newblock A comparison of the two one-sided tests procedure and the power
+  approach for assessing the equivalence of average bioavailability.
+\newblock {\em Journal of Pharmacokinetics and Biopharmaceutics},
+  15(6):657--680, 1987.
+
+\bibitem{soni2026gates}
+Deepak Soni.
+\newblock Falsifiable release gates for self-improving systems: Standing
+  invariants at scale.
+\newblock {\em arXiv preprint arXiv:2607.13070}, 2026.
+
+\bibitem{tallam2026fiveplane}
+Krti Tallam.
+\newblock A five-plane reference architecture for runtime governance of
+  production ai agents.
+\newblock {\em arXiv preprint arXiv:2606.12320}, 2026.
+
+\bibitem{tamang2026beyondtopk}
+Sagar Tamang, Ayush Vyas, and Tabarakul Hazarika.
+\newblock Beyond top-k: How agents navigate document collections.
+\newblock {\em arXiv preprint arXiv:2608.06305}, 2026.
+
+\bibitem{aws2026erp}
+Venkat Tatavarthy, Beth Sharp, and Ganesh Suryanarayanan.
+\newblock Transforming erp with agentic ai.
+\newblock AWS for SAP Blog, 2026.
+
+\bibitem{turner2007cluster}
+Rebecca~M. Turner, Ian~R. White, and Tim Croudace.
+\newblock Analysis of cluster randomized cross-over trial data: A comparison of
+  methods.
+\newblock {\em Statistics in Medicine}, 26(2):274--289, 2007.
+
+\bibitem{aws2026agentops}
+Anastasia Tzeveleka, Anna Gr{\"u}ebler, Antonio Rodriguez, Sergio~Garc{\'e}s
+  Vitale, and Aris Tsakpinis.
+\newblock Agentops: Operationalize agentic ai at scale with amazon bedrock
+  agentcore.
+\newblock AWS Machine Learning Blog, 2026.
+
+\bibitem{wang2026bm25scale}
+Pengyu Wang, Benfeng Xu, Shaohan Wang, Mingxuan Du, Xin Zeng, Huarui Wu, Lei
+  Zhang, and Licheng Zhang.
+\newblock Bm25 wins at scale: On the effectiveness of lexical search in
+  scientific literature retrieval.
+\newblock {\em arXiv preprint arXiv:2607.26497}, 2026.
+
+\bibitem{wang2026handbook}
+Ruhan Wang, Yucheng Shi, Zongxia Li, Zhongzhi Li, Yue Yu, Junyao Yang, Kishan
+  Panaganti, Haitao Mi, Dongruo Zhou, and Leoweiliang.
+\newblock Harness handbook: Making evolving agent harnesses readable,
+  navigable, and editable.
+\newblock {\em arXiv preprint arXiv:2607.13285}, 2026.
+
+\bibitem{wang2026phantom}
+Su~Wang, Pin Qian, Yifan Lin, Jingzhou Xu, Yihang Chen, Xiaochong Jiang, Lifei
+  Liu, and Haoran Yu.
+\newblock Phantom guardrails: When self-improving agent harnesses fix failures
+  that never happened.
+\newblock {\em arXiv preprint arXiv:2607.13083}, 2026.
+
+\bibitem{wang2026compound}
+Wenxiao Wang, Priyatham Kattakinda, and Soheil Feizi.
+\newblock Do agent optimizers compound? a continual-learning evaluation on
+  terminal-bench 2.0.
+\newblock {\em arXiv preprint arXiv:2607.14004}, 2026.
+
+\bibitem{wang2026skillcorpus}
+Yanze Wang, Pengfei Yao, Tianyi Sun, Chuanrui Hu, Yan Xiao, Yunyun Han, Yifan
+  Chen, Jun Sun, and Yafeng Deng.
+\newblock Skillcorpus: Consolidating and evaluating the open skill ecosystem
+  for real-world llm agents.
+\newblock {\em arXiv preprint arXiv:2607.15557}, 2026.
+
+\bibitem{xie2024osworld}
+Tianbao Xie, Danyang Zhang, Jixuan Chen, Xiaochuan Li, Siheng Zhao, Ruisheng
+  Cao, Toh~Jing Hua, Zhoujun Cheng, Dongchan Shin, Fangyu Lei, Yitao Liu,
+  Yiheng Xu, Shuyan Zhou, Silvio Savarese, Caiming Xiong, Victor Zhong, and Tao
+  Yu.
+\newblock {OSWorld}: Benchmarking multimodal agents for open-ended tasks in
+  real computer environments.
+\newblock arXiv:2404.07972v1, \url{https://arxiv.org/abs/2404.07972v1}, 2024.
+
+\bibitem{xie2026composition}
+Yi~Xie, Jiawei Du, Yu~Cheng, Jiuan Zhou, and Zhaoxia Yin.
+\newblock Benign in isolation, harmful in composition: Security risks in agent
+  skill ecosystems.
+\newblock {\em arXiv preprint arXiv:2606.15242}, 2026.
+
+\bibitem{xie2026voicemem}
+Zhifei Xie, Jiaqi Lang, Ze~An, Yifan Zhao, Dongchao Yang, Kai Li, Ziyang Ma,
+  Mingbao Lin, Chunyan Miao, and Shuicheng Yan.
+\newblock Voicemem: Streaming dual-brain memory for real-time interaction.
+\newblock arXiv:2608.26005v1, 2026.
+
+\bibitem{xue2026longcontext}
+Yue Xue.
+\newblock How agent skills fail under long contexts: A white-box study in code
+  auditing.
+\newblock {\em arXiv preprint arXiv:2607.17937}, 2026.
+
+\bibitem{zhang2026agentforesight}
+Boxuan Zhang, Jianing Zhu, Zeru Shi, Dongfang Liu, and Ruixiang Tang.
+\newblock Agentforesight: Online auditing for early failure prediction in
+  multi-agent systems.
+\newblock {\em arXiv preprint arXiv:2605.08715}, 2026.
+
+\bibitem{zhang2026misalignment}
+Chengjun Zhang, Yang Gao, Jianna Hur, Jingjing Zhang, and Sagar Samtani.
+\newblock Cross-layer misalignment detection in agent skills: A progressive
+  loading-aware contrastive learning approach.
+\newblock {\em arXiv preprint arXiv:2607.10534}, 2026.
+
+\bibitem{zhang2026skilllife}
+Chenxu Zhang, Zhou Liu, Wu~Xin, and Wentao Zhang.
+\newblock {SkillLifeBench}: Benchmarking security across the lifecycle of agent
+  skills.
+\newblock arXiv:2610.35215v1, 2026.
+
+\end{thebibliography}

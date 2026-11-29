@@ -1,0 +1,10 @@
+{
+  "binding_vectors": 256,
+  "compatible_replica_controls": 1,
+  "outcomes": {
+    "bind": 1,
+    "defer": 1,
+    "reject": 254
+  },
+  "timeout_cases": 10
+}

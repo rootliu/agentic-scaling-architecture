@@ -1,0 +1,54 @@
+\small
+\begin{longtable}{P{0.10}P{0.22}P{0.28}P{0.40}}
+\caption{Agent tool categories, examples and evidence. T denotes a task action, H a Harness control and S a Scaffold control.}\label{tab:tool-catalogue}\\
+\hline ID & Category & Example implementations & What the caller or operator checks \\ \hline
+\endfirsthead
+\multicolumn{4}{l}{Table~\thetable\ continued. T: task action. H: Harness. S: Scaffold.}\\
+\hline ID & Category & Example implementations & What the caller or operator checks \\ \hline
+\endhead
+\hline
+\endfoot
+T01 & PDF reading & PyMuPDF, pypdf, Poppler & Return the requested page and its text. Render the page to check columns or figures. \\
+T02 & Optical character recognition & Tesseract, PaddleOCR, OCRmyPDF & Recover text from a scanned page and check it against the source image. \\
+T03 & Shell commands & Bash, Zsh, PowerShell & Return stdout, stderr and exit status for the authorized command. \\
+T04 & Interactive code execution & Python, IPython, Jupyter & Return values or exceptions. Record the kernel state on which later cells depend. \\
+T05 & File access & pathlib, GNU Coreutils, Filesystem MCP Server & Read or write a scoped path and return its content or artifact identity. \\
+T06 & File and content search & ripgrep, git grep, fd & Return matched lines and locations or paths matching a name. \\
+T07 & Text editing and patching & Deep Agents edit-file tool, git apply, GNU patch & Return the changed paths and report rejected edits. \\
+T08 & Web search & Brave Search API, Tavily, SearXNG & Return candidate URLs and snippets for source selection. \\
+T09 & HTTP and API retrieval & curl, HTTPX, Firecrawl & Fetch a specified URL and retain status, source and response. \\
+T10 & Browser actions & Playwright, Selenium, Puppeteer & Interact with a page and inspect the resulting elements or screenshot. \\
+T11 & Desktop actions & PyAutoGUI, xdotool & Send input to a window and inspect the resulting screen. \\
+T12 & Spreadsheets & openpyxl, pandas, LibreOffice Calc & Check cells, formulas or recalculated totals in a workbook. \\
+T13 & Documents and slides & python-docx, python-pptx, LibreOffice & Return edited content and inspect the rendered pages when layout matters. \\
+T14 & SQL queries & DuckDB, sqlite3, psql & Return typed columns and rows from an authorized data snapshot. \\
+T15 & Enterprise search & Elasticsearch, pgvector, Qdrant & Retrieve permitted passages with document IDs for source verification. \\
+T16 & Image and media processing & Pillow, OpenCV, FFmpeg & Return a transformed image or frames with source timestamps. \\
+T17 & Version control & Git CLI, GitPython, GitHub CLI & Return a diff, commit ID or pull request identifier. \\
+T18 & Enterprise collaboration & Jira REST API, Slack Web API, Microsoft Graph & Return the issue, message or meeting ID and verify the intended destination. \\
+T19 & Code diagnostics & Pyright, clangd & Report locations and diagnostics against the edited file revision. \\
+H01 & Tool discovery & MCP Python SDK, FastMCP & Record visible operations and their schemas for this principal and task. \\
+H02 & Schema validation & Pydantic, Ajv & Identify missing or invalid fields before dispatch or result acceptance. \\
+H03 & Authorization & Open Policy Agent, Casbin & Record the policy revision, identity, scope and verdict before effects occur. \\
+H04 & Workflow and delegation & LangGraph, Temporal Workflows & Admit the Skill path, scope delegated work and record its inputs and outputs. \\
+H05 & Human approval & LangGraph interrupts, Temporal Signals & Resume the identified run only after checking the decision and approved scope. \\
+H06 & Result verification & pytest, Pandera, Great Expectations & Evaluate the Skill's postconditions against versioned inputs and receipts. \\
+H07 & Planning and progress & Deep Agents write-todos tool, Markdown checklists & Retain the current step and its status. Check actual completion against evidence. \\
+H08 & Context management & LangChain summarization middleware, Deep Agents file backend & Bound the active prompt and keep source handles for omitted evidence. \\
+H09 & Cross-session memory & LangGraph InMemoryStore, PostgresStore & Read scoped records across threads and verify their origin and freshness. \\
+H10 & Workflow checkpoints and replay & LangGraph SqliteSaver, PostgresSaver & Recover node and thread state. Check receipts before replaying effects. \\
+H11 & Call limits and stopping & LangChain model-call and tool-call limit middleware & Record consumed calls, remaining budget and the stop reason. \\
+H12 & Tool testing and release & pytest, Git, MCP Python SDK & Test the candidate and record its digest, permissions and approved version. \\
+S01 & Container runtimes & Docker Engine, Podman, containerd & Record image digest, mounts, resource limits and tenant scope. \\
+S02 & Virtual-machine isolation & Firecracker, Cloud Hypervisor & Record guest identity, trust zone and authorized devices. \\
+S03 & Sandbox management & OpenSandbox, E2B & Run a pinned executable and verify timeouts, exit status and artifact collection. \\
+S04 & Browser engines and sessions & Chromium, Firefox, WebKit & Supply the engine and session. Verify storage boundaries separately from host isolation. \\
+S05 & Model serving & vLLM, SGLang, llama-server & Verify the served profile, replica and failover against the admitted configuration. \\
+S06 & Routing and egress & Envoy, Cilium, Kubernetes NetworkPolicy & Enforce the approved route and destination. Fence or deduplicate effectful retries. \\
+S07 & Instance scheduling & Kubernetes Agent Sandbox, Kubernetes Jobs & Record quota, queue time, lease and release for the dispatched instance. \\
+S08 & Workload identity & SPIRE, HashiCorp Vault & Bind the scoped credential and expiry to the worker and destination. \\
+S09 & Artifact verification & Cosign, Notation & Verify publisher and digest at deployment or load. \\
+S10 & Execution telemetry & OpenTelemetry, Prometheus, Jaeger & Join resource use, spans and exit cause to the node and worker. \\
+S11 & Environment snapshots & Firecracker snapshots, QEMU savevm & Record the VM and disk versions. Recheck leases, identity and external effects after restore. \\
+\end{longtable}
+\normalsize

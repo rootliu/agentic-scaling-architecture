@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "usage": "toplevel",
+      "filename": "main.tex"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/artifact_v29/README.md"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/artifact_v29/evaluate.py"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/artifact_v29/ir_contract.py"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/artifact_v29/results/fault-cases.csv"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/artifact_v29/results/summary.json"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/artifact_v29/test_contract.py"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/scaffold_v30/README.md"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/scaffold_v30/binding.py"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/scaffold_v30/check.py"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/scaffold_v30/results.json"
+    }
+  ],
+  "spec_version": 1,
+  "texlive_version": "2025",
+  "process": {
+    "compiler": "pdflatex"
+  }
+}
