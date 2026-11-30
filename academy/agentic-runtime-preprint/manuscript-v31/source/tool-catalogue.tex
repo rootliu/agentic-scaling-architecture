@@ -29,16 +29,17 @@ T18 & Enterprise collaboration & Jira REST API, Slack Web API, Microsoft Graph &
 T19 & Code diagnostics & Pyright, clangd & Report locations and diagnostics against the edited file revision. \\
 H01 & Tool discovery & MCP Python SDK, FastMCP & Record visible operations and their schemas for this principal and task. \\
 H02 & Schema validation & Pydantic, Ajv & Identify missing or invalid fields before dispatch or result acceptance. \\
-H03 & Authorization & Open Policy Agent, Casbin & Record the policy revision, identity, scope and verdict before effects occur. \\
-H04 & Workflow and delegation & LangGraph, Temporal Workflows & Admit the Skill path, scope delegated work and record its inputs and outputs. \\
+H03 & Authorization & Open Policy Agent, Casbin & Decide outside the model. Record the policy revision, identity, scope and verdict before effects occur, with the session binding, budget and lifetime of any capability issued. \\
+H04 & Workflow and delegation & LangGraph, Temporal Workflows & Admit the Skill path and record its inputs and outputs. Each delegation hop may only attenuate budget and lifetime, never expand them or cross sessions. \\
 H05 & Human approval & LangGraph interrupts, Temporal Signals & Resume the identified run only after checking the decision and approved scope. \\
-H06 & Result verification & pytest, Pandera, Great Expectations & Evaluate the Skill's postconditions against versioned inputs and receipts. \\
+H06 & Result verification & pytest, Pandera, Great Expectations; a separate semantic judge & Evaluate the Skill's postconditions against versioned inputs and receipts. Report mechanical and semantic coverage separately, and the judge's error rates in both directions by defect class. Satisfaction is not success. \\
 H07 & Planning and progress & Deep Agents write-todos tool, Markdown checklists & Retain the current step and its status. Check actual completion against evidence. \\
 H08 & Context management & LangChain summarization middleware, Deep Agents file backend & Bound the active prompt and keep source handles for omitted evidence. \\
-H09 & Cross-session memory & LangGraph InMemoryStore, PostgresStore & Read scoped records across threads and verify their origin and freshness. \\
-H10 & Workflow checkpoints and replay & LangGraph SqliteSaver, PostgresSaver & Recover node and thread state. Check receipts before replaying effects. \\
+H09 & Cross-session memory & LangGraph InMemoryStore, PostgresStore & Read scoped records across threads and verify their origin and freshness. Retire entries on measured contribution; a matched with-and-without comparison separates a harmful store from a merely unused one. \\
+H10 & Workflow checkpoints and replay & LangGraph SqliteSaver, PostgresSaver & Recover node and thread state. Identify the code actually executed, not only the version selected. Check receipts before replaying effects. \\
 H11 & Call limits and stopping & LangChain model-call and tool-call limit middleware & Record consumed calls, remaining budget and the stop reason. \\
-H12 & Tool testing and release & pytest, Git, MCP Python SDK & Test the candidate and record its digest, permissions and approved version. \\
+H12 & Tool testing and release & pytest, Git, MCP Python SDK & Test the candidate and record its digest, permissions and approved version. Re-run a fixed input set across model versions and report output agreement, which same-seed replay does not establish. \\
+H13 & Content admission and sanitization & SPILLWAY-style ingress rules and typed identity fields & Strip forged turns and instruction-like regions before the model reads them, retaining what was removed. Admit an effectful call only when every target absent from the user's task arrived in a typed identity field rather than free text. \\
 S01 & Container runtimes & Docker Engine, Podman, containerd & Record image digest, mounts, resource limits and tenant scope. \\
 S02 & Virtual-machine isolation & Firecracker, Cloud Hypervisor & Record guest identity, trust zone and authorized devices. \\
 S03 & Sandbox management & OpenSandbox, E2B & Run a pinned executable and verify timeouts, exit status and artifact collection. \\
@@ -47,7 +48,7 @@ S05 & Model serving & vLLM, SGLang, llama-server & Verify the served profile, re
 S06 & Routing and egress & Envoy, Cilium, Kubernetes NetworkPolicy & Enforce the approved route and destination. Fence or deduplicate effectful retries. \\
 S07 & Instance scheduling & Kubernetes Agent Sandbox, Kubernetes Jobs & Record quota, queue time, lease and release for the dispatched instance. \\
 S08 & Workload identity & SPIRE, HashiCorp Vault & Bind the scoped credential and expiry to the worker and destination. \\
-S09 & Artifact verification & Cosign, Notation & Verify publisher and digest at deployment or load. \\
+S09 & Artifact verification & Cosign, Notation & Verify publisher and digest at deployment or load, and confirm the loaded digest matches the version selected. \\
 S10 & Execution telemetry & OpenTelemetry, Prometheus, Jaeger & Join resource use, spans and exit cause to the node and worker. \\
 S11 & Environment snapshots & Firecracker snapshots, QEMU savevm & Record the VM and disk versions. Recheck leases, identity and external effects after restore. \\
 \end{longtable}
