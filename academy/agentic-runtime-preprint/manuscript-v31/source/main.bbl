@@ -36,6 +36,12 @@ Robert Belson, Aditya Lolla, and Chris Smith.
   services.
 \newblock AWS Infrastructure and Sustainability Blog, 2026.
 
+\bibitem{bodhwani2026gauge}
+Umesh Bodhwani, Thanh Tran, and Kai Wei.
+\newblock {GAUGE}: When not to trust {LLM}-as-a-judge in user-simulated
+  evaluation of task-oriented agents.
+\newblock arXiv:2609.12191v1, \url{https://arxiv.org/abs/2609.12191v1}, 2026.
+
 \bibitem{busch2026ctx}
 Matthias Busch, Marius Tacke, Roland~C. Aydin, Christian Feiler, and
   Christian~J. Cyron.
@@ -136,6 +142,12 @@ Byron Jones and Michael~G. Kenward.
 \newblock {\em Design and Analysis of Cross-Over Trials}.
 \newblock Chapman and Hall/CRC, 2014.
 
+\bibitem{suresh2026agentcap}
+Aravinda~Kashyap Kabbinamakki~Suresh and Peng Gao.
+\newblock {AgentCap}: Capability-based runtime authorization for secure {LLM}
+  agent execution.
+\newblock arXiv:2611.00729v1, \url{https://arxiv.org/abs/2611.00729v1}, 2026.
+
 \bibitem{karten2026prime}
 Seth Karten, Alex~L. Zhang, Kevin Thomas, Sebastian M{\"u}ller, Elie Bakouch,
   Daniel Auras, Mika Senghaas, Fares Obeid, Konstantin Dunas, Johannes
@@ -190,6 +202,12 @@ Xiang Li, Siyu Lu, Federica Sarro, Claire Le~Goues, and He~Ye.
 \newblock {HerAgent}: A block-level checkpointing harness for coding-agent
   environment setup.
 \newblock arXiv:2611.18443v1, \url{https://arxiv.org/abs/2611.18443v1}, 2026.
+
+\bibitem{lim2026spillway}
+Woosang Lim, Yeseul Chang, and Jaewoo Lee.
+\newblock {SPILLWAY}: Separating target admission from sanitization to defend
+  tool-using agents against prompt injection.
+\newblock arXiv:2611.07222v3, \url{https://arxiv.org/abs/2611.07222v3}, 2026.
 
 \bibitem{lin2026wml}
 Zibin Lin, Shengli Zhang, Taotao Wang, Yihan Xia, Deen Ma, and Guofu Liao.
@@ -256,7 +274,7 @@ Vladimiros Peilivanidis.
 \newblock Don't prompt your agents. equip them: Skillware as a modular standard
   for sovereign, auditable, and deterministic capability execution for logical
   systems.
-\newblock arXiv:2611.07652v1, 2026.
+\newblock arXiv:2611.07652v1, \url{https://arxiv.org/abs/2611.07652v1}, 2026.
 
 \bibitem{piaggio2012noninferiority}
 Gilda Piaggio, Diana~R. Elbourne, Stuart~J. Pocock, Stephen J.~W. Evans,
@@ -400,6 +418,12 @@ Chengjun Zhang, Yang Gao, Jianna Hur, Jingjing Zhang, and Sagar Samtani.
 Chenxu Zhang, Zhou Liu, Wu~Xin, and Wentao Zhang.
 \newblock {SkillLifeBench}: Benchmarking security across the lifecycle of agent
   skills.
-\newblock arXiv:2610.35215v1, 2026.
+\newblock arXiv:2610.35215v1, \url{https://arxiv.org/abs/2610.35215v1}, 2026.
+
+\bibitem{zhang2026ratchet}
+Xing Zhang, Yanwei Cui, Guanghui Wang, Ziyuan Li, Wei Qiu, Bing Zhu, and
+  Peiyang He.
+\newblock Ratchet: How reliable must an {LLM} judge be to retire a skill?
+\newblock arXiv:2605.22148v3, \url{https://arxiv.org/abs/2605.22148v3}, 2026.
 
 \end{thebibliography}
