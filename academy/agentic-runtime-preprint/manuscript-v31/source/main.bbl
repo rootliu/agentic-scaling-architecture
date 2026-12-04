@@ -222,6 +222,14 @@ Banruo Liu, Haoran Qiu, Íñigo Goiri, Rodrigo Fonseca, Ricardo Bianchini, and
   production scale.
 \newblock {\em arXiv preprint arXiv:2608.00101}, 2026.
 
+\bibitem{liu2026calibrationcontrol}
+Yaxiao Liu.
+\newblock Agent calibration: Constructed report-trace controls for acceptance
+  rules.
+\newblock Companion repository,
+  \url{https://github.com/rootliu/agent-calibration/tree/main/experiments/financial-report-calibration},
+  2026.
+
 \bibitem{luo2026gsme}
 Xiaotian Luo, Fengxingyu Wang, Chuanrui Hu, Dizhan Xue, and Yafeng Deng.
 \newblock Self-evolving agent harnesses via gated semantic quality-diversity.

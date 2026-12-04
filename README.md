@@ -17,11 +17,13 @@
 
 ## 三层栈
 
-| 层 | 名称 | 职责 | 扩展轴 |
+| 平面 | 名称 | 职责 | 扩展轴 |
 |---|---|---|---|
-| L3 | **Skills**（Specification Plane） | specs / I/O schema / 调用·终止·循环条件；组装并推送进 LLM context | 逻辑扩展（𝒯↑） |
-| L2 | **Harness**（Capability / Contract Plane） | 契约翻译 + 能力供给（tool synthesis）+ 维护子系统 | 契约（解耦点） |
-| L1 | **Scaffold**（Execution / Isolation Plane） | microVM / sandbox / bash / 隔离与算力（含推理 serving 容量） | 物理扩展（Θ↑） |
+| Specification | **Skills**（Specification Plane） | specs / I/O schema / 调用·终止·循环条件；组装并推送进 LLM context | 逻辑扩展（𝒯↑） |
+| Capability / Contract | **Harness**（Capability / Contract Plane） | 契约翻译 + 能力供给（tool synthesis）+ 维护子系统 | 契约（解耦点） |
+| Execution / Isolation | **Scaffold**（Execution / Isolation Plane） | microVM / sandbox / bash / 隔离与算力（含推理 serving 容量） | 物理扩展（Θ↑） |
+
+> 三层一律称 **Scaffold / Harness / Skills**，不再使用 L1/L2/L3 编号，以免与其他论文的分层记号混淆。
 
 ## 六条可检验命题
 
@@ -33,6 +35,8 @@
 - **C6** 分层 NFR：按层设计性能/可靠/可用/安全
 
 ## 形式化命题
+
+> **命题效力（与 v31 正文一致）**：当前独立主张为 **P1**（成本感知的解耦）与仍可单独检验的 **P15 / P16 / P17**。**P2–P14 自 v21 起已撤回、并入 P1 的六项义务或降级为机制假设**，下文保留原文仅供与旧稿对照，**不得再作为独立主张引用**；单一事实源为 [notes/07-创新点总结.md](notes/07-创新点总结.md)。H12 的跨模型发布检查在早期草稿中编为 P14，现作为 Harness 义务而非独立命题。
 
 - **P1**（解耦）：∂Θ/∂\|S\|≈0 且 ∂𝒯/∂\|X\|=0；充要前提 = 维护开销只依赖 token 流量、不依赖 Skills 语义复杂度
 - **P2**（契约充分性）：解耦充分条件 = 良定义契约 H，S 与 X 无直接依赖
