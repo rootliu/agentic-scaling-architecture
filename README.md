@@ -1,4 +1,4 @@
-> 最新 GitHub 论文修订为 **v31**。[论文 PDF](academy/agentic-runtime-preprint/manuscript-v31/agentic-runtime-v31.pdf) · [正文及 §5.2](academy/agentic-runtime-preprint/manuscript-v31/source/main.tex) · [表 6 工具清单](academy/agentic-runtime-preprint/manuscript-v31/source/tool-catalogue.tex) · [arXiv 公开记录](https://arxiv.org/abs/2608.27086)
+> 最新 GitHub 论文修订为 **v31**。[论文 PDF](academy/agentic-runtime-preprint/manuscript-v31/agentic-runtime-v31.pdf) · [正文及 §5.2](academy/agentic-runtime-preprint/manuscript-v31/source/main.tex) · [表 6 工具清单](academy/agentic-runtime-preprint/manuscript-v31/source/tool-catalogue.tex) · [arXiv 公开记录](https://arxiv.org/abs/2608.27086) · [中文现状稿 PPT（19 页）](academy/agentic-runtime-preprint/manuscript-v31/presentation/agentic-runtime-v31-status-zh.pptx)
 
 # Agentic Scaling Architecture
 
