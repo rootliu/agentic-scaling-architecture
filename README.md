@@ -2,6 +2,10 @@
 
 # Agentic Scaling Architecture
 
+**2026 年 12 月 23 日 · 技术与业务讲稿**　[中文 PPT](academy/agentic-runtime-preprint/manuscript-v31/presentation/agentic-runtime-v31-zh-20261223.pptx) · [English PPT](academy/agentic-runtime-preprint/manuscript-v31/presentation/agentic-runtime-v31-en-20261223.pptx)
+
+结合三层架构与可选小模型助手，说明执行、检查和部署权限如何分开。
+
 [![arXiv](https://img.shields.io/badge/arXiv-2608.27086-b31b1b.svg)](https://arxiv.org/abs/2608.27086)
 
 一个 agentic runtime 的三层参考架构研究 —— **Scaffold · Harness · Skills**，
