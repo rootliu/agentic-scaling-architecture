@@ -2,6 +2,8 @@
 
 # Agentic Scaling Architecture
 
+[从报表字段反推三层职责 · v31 中文对读](academy/agentic-runtime-preprint/manuscript-v31/evidence-contract-zh.md)　§7.3、§7.5 说明如何从一个报表单元格推导证据义务，提出分别检验接口兼容和检索覆盖的索引替换试验。
+
 **2026 年 12 月 23 日 · 技术与业务讲稿**　[中文 PPT](academy/agentic-runtime-preprint/manuscript-v31/presentation/agentic-runtime-v31-zh-20261223.pptx) · [English PPT](academy/agentic-runtime-preprint/manuscript-v31/presentation/agentic-runtime-v31-en-20261223.pptx)
 
 结合三层架构与可选小模型助手，说明执行、检查和部署权限如何分开。
