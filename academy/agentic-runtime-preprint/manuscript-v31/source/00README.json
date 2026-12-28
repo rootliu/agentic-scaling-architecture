@@ -30,6 +30,22 @@
     },
     {
       "usage": "ignore",
+      "filename": "anc/audit_v31/README.md"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/audit_v31/audit.py"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/audit_v31/results.json"
+    },
+    {
+      "usage": "ignore",
+      "filename": "anc/audit_v31/test_audit.py"
+    },
+    {
+      "usage": "ignore",
       "filename": "anc/scaffold_v30/README.md"
     },
     {

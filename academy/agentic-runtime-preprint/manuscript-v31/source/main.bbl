@@ -96,6 +96,13 @@ Run-Ze Fan, Zihao Zhang, Simin Ma, Yebowen Hu, Shouju Wang, Kaiqiang Song, Fei
   \url{https://github.com/firecracker-microvm/firecracker/blob/main/docs/snapshotting/snapshot-support.md}.
 \newblock Accessed 29 November 2026.
 
+\bibitem{gao2023alce}
+Tianyu Gao, Howard Yen, Jiatong Yu, and Danqi Chen.
+\newblock Enabling large language models to generate text with citations.
+\newblock In {\em Proceedings of EMNLP 2023}, pages 6465--6488. Association for
+  Computational Linguistics, 2023.
+\newblock \url{https://doi.org/10.18653/v1/2023.emnlp-main.398}.
+
 \bibitem{goguen1982noninterference}
 Joseph~A. Goguen and Jos{\'e} Meseguer.
 \newblock Security policies and security models.
@@ -283,6 +290,15 @@ Vladimiros Peilivanidis.
   for sovereign, auditable, and deterministic capability execution for logical
   systems.
 \newblock arXiv:2611.07652v1, \url{https://arxiv.org/abs/2611.07652v1}, 2026.
+
+\bibitem{petroni2021kilt}
+Fabio Petroni, Aleksandra Piktus, Angela Fan, Patrick Lewis, Majid Yazdani,
+  Nicola De~Cao, James Thorne, Yacine Jernite, Vladimir Karpukhin, Jean
+  Maillard, Vassilis Plachouras, Tim Rockt{\"a}schel, and Sebastian Riedel.
+\newblock {KILT}: a benchmark for knowledge intensive language tasks.
+\newblock In {\em Proceedings of NAACL-HLT 2021}, pages 2523--2544. Association
+  for Computational Linguistics, 2021.
+\newblock \url{https://doi.org/10.18653/v1/2021.naacl-main.200}.
 
 \bibitem{piaggio2012noninferiority}
 Gilda Piaggio, Diana~R. Elbourne, Stuart~J. Pocock, Stephen J.~W. Evans,

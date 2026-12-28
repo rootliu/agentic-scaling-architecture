@@ -1,0 +1,135 @@
+{
+  "scope": "v29 single sales snapshot, fixed read contract at t=10, ten binary mutations",
+  "snapshot_sha256": {
+    "evaluate.py": "b06169c048f5910f7955f5444bb135b77902aa10ae220b686ffe5da2ee4038b7",
+    "ir_contract.py": "892d3a8df65b89bf92a283bb2ff93073ffef58e668aedd08b0bb1372e574ef26"
+  },
+  "universe": "one mask per integer in [0,1024)",
+  "authority": "fixture authors, retrospective replay, no independent production inventory",
+  "exclusions": [
+    "all other fixtures and mutation values"
+  ],
+  "unresolved_masks": [],
+  "masks": {
+    "cases": 1024,
+    "accepted": 1,
+    "rejected": 1023,
+    "fault_dimensions": 10,
+    "oracle_disagreements": 0,
+    "single_fault_cases": 10,
+    "multiple_fault_cases": 1013,
+    "injected_occurrences": 5120,
+    "first_reasons": 1023,
+    "occurrences_not_named": 4097,
+    "by_dimension": {
+      "source_digest": {
+        "injected": 512,
+        "reason": "SOURCE_CHANGED",
+        "first": 512
+      },
+      "theme_version": {
+        "injected": 512,
+        "reason": "THEME_CHANGED",
+        "first": 256
+      },
+      "principal": {
+        "injected": 512,
+        "reason": "UNAUTHORIZED",
+        "first": 128
+      },
+      "domain": {
+        "injected": 512,
+        "reason": "WRONG_DOMAIN",
+        "first": 64
+      },
+      "period": {
+        "injected": 512,
+        "reason": "STALE",
+        "first": 32
+      },
+      "unit": {
+        "injected": 512,
+        "reason": "SEMANTIC_MISMATCH",
+        "first": 16
+      },
+      "rationale_id": {
+        "injected": 512,
+        "reason": "UNAPPROVED_RATIONALE",
+        "first": 8
+      },
+      "relation": {
+        "injected": 512,
+        "reason": "RELATION_MISMATCH",
+        "first": 4
+      },
+      "operation": {
+        "injected": 512,
+        "reason": "OPERATION_DENIED",
+        "first": 2
+      },
+      "max_bytes": {
+        "injected": 512,
+        "reason": "BUDGET_EXCEEDED",
+        "first": 1
+      }
+    }
+  },
+  "lifecycle": [
+    {
+      "case": "unchanged",
+      "old_epoch": 0,
+      "current_epoch": 0,
+      "old_ticket": "OK",
+      "fresh_request": "OK",
+      "same_read_projection": true,
+      "ticket_action": "keep",
+      "projection_action": "keep"
+    },
+    {
+      "case": "extended_validity",
+      "old_epoch": 0,
+      "current_epoch": 1,
+      "old_ticket": "REVALIDATE",
+      "fresh_request": "OK",
+      "same_read_projection": true,
+      "ticket_action": "reissue",
+      "projection_action": "keep"
+    },
+    {
+      "case": "revoked",
+      "old_epoch": 0,
+      "current_epoch": 1,
+      "old_ticket": "REVALIDATE",
+      "fresh_request": "UNAUTHORIZED",
+      "same_read_projection": null,
+      "ticket_action": "withdraw_or_withhold",
+      "projection_action": "withdraw_or_withhold"
+    },
+    {
+      "case": "replaced_bytes",
+      "old_epoch": 0,
+      "current_epoch": 1,
+      "old_ticket": "REVALIDATE",
+      "fresh_request": "SOURCE_CHANGED",
+      "same_read_projection": null,
+      "ticket_action": "withdraw_or_withhold",
+      "projection_action": "withdraw_or_withhold"
+    },
+    {
+      "case": "expired",
+      "old_epoch": 0,
+      "current_epoch": 0,
+      "old_ticket": "STALE",
+      "fresh_request": "STALE",
+      "same_read_projection": null,
+      "ticket_action": "withdraw_or_withhold",
+      "projection_action": "withdraw_or_withhold"
+    }
+  ],
+  "unmeasured": [
+    "report support and release",
+    "index coverage",
+    "repair",
+    "scaling"
+  ]
+}
