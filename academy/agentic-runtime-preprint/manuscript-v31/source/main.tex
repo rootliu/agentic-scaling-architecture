@@ -369,7 +369,7 @@ where $I$ and $O$ are the run-level typed inputs and outputs, $G$ is the activat
 
 Figure~\ref{fig:harness-contract} makes the Harness boundary concrete. A useful shorthand is: \textit{probabilistically written, deterministically and auditably executed}. The phrase does not imply that execution outcomes are deterministic; external services and models remain variable. It means that the authorization decision, declared effects, selected versions, and evidence requirements can be reconstructed from the recorded contract.
 
-The contract also makes selective activation observable. The registry can contain many Skills, but $c$ changes only when activated behavior on an admitted path changes. This prevents registry cardinality from being mistaken for a capability intervention and gives the experiment a stable treatment identity.
+Section~\ref{sec:target-migration} uses these fields to distinguish a preserved output obligation from a replaced tool binding. The contract also makes selective activation observable. The registry can contain many Skills, but $c$ changes only when activated behavior on an admitted path changes. This prevents registry cardinality from being mistaken for a capability intervention and gives the experiment a stable treatment identity.
 
 \subsection{When may a Scaffold replace a worker?}
 \label{sec:scaffold-binding}
@@ -967,6 +967,38 @@ Adoption should be evaluated on both planes in Table~\ref{tab:evidence-planes}. 
 The Harness also creates a control-plane concentration risk. If its compiler, registry, or policy evaluator is unavailable, admission may stop; if one is compromised, a typed contract can become false assurance. Implementations need replicated control services, signed artifacts, independent attestation, and a declared degraded mode. New requests should fail closed when compilation is unavailable. Cached decisions require explicit freshness bounds, and registry failure may preserve already activated versions for in-flight work without admitting new ones. Degradation should reduce capability rather than widen governance.
 
 Harness mediation and stack-external data access also have costs. Contract compilation, invariant evaluation, telemetry integration, semantic joins, and evidence retention consume latency, capacity, and administrative effort. Their cost must be measured against avoided failures and improved auditability; this paper provides no measured overhead. Selective activation can miss a relevant Skill, strict closure can reject useful exploration, path checking can be expensive for dynamic graphs, trace retention can conflict with privacy, and physical decoupling can fail under specialized hardware or residency constraints. The contracts make these trade-offs attributable; they do not remove them.
+
+\subsubsection{Which obligations survive a change of model and operating environment?}
+\label{sec:target-migration}
+
+Suppose a firm must move a weekly reporting agent from Copilot Studio with SAP access to a locally operated Harness using a DeepSeek model and Yonyou data in mainland China. The business owner still needs a weekly summary. A local reviewer also needs a period-specific reconciliation schedule for a tax workpaper. Copying the source template would omit this schedule. Replacing the weekly report with the schedule would silently drop a service.
+
+There are two distinct integration decisions. Copilot Studio documents both user and maker credentials for connectors \cite{msCopilotConnectors}. DeepSeek documents a function call whose implementation runs outside the model \cite{deepseekToolCalls}. A proposed function and arguments therefore leave the target principal, effective permissions and actual executor to be established locally. This example specifies a design exercise. It makes no claim about regional product availability, a deployed integration or tax compliance.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Migration review at the level of individual obligations. Split a mixed requirement into separate rows before comparing versions.}
+\label{tab:migration-obligations}
+\begin{tabular}{P{0.18}P{0.39}P{0.43}}
+\hline
+Disposition & Owner's decision & Evidence required at the target \\
+\hline
+$K$ Keep & Retain the weekly net total and its links to contributing entries. & Replay equivalent fixtures. Check signed amounts, period boundaries and row links independently in each system. \\
+$M$ Replace & The data owner approves a local read operation in place of the SAP query. Finance approves the field mapping. & Bind the Yonyou adapter, identity and scope. Test mapped keys, units and reversals against a local control total. \\
+$N$ Add & A local specialist specifies the additional schedule, effective rule version and review role. & Verify the applicable period, fields, calculations and provenance against a separate target fixture. Hold on missing rules. \\
+$X$ Forbid & For this assignment, prohibit ledger writes, filing and export of raw rows outside the approved environment. & Challenge each boundary with a simulated request. Check denial and an independent effect log. Missing observation leaves the check unresolved. \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{Compile before reading.}
+Record a source and target identifier where applicable, approver, effective interval and test for each row of Table~\ref{tab:migration-obligations}. An unmapped required field blocks release. The Skill declares both artifacts and their checks. A source trace may suggest a workflow. Local owners approve the target calculation and template. The Harness searches an approved registry for a read restricted to the named entity, ledger, fields and period. If no binding qualifies, stage an adapter against synthetic fixtures for review. Only after approval may the Scaffold use a short-lived read credential, enforce the destination and return page receipts under the contract of Section~\ref{sec:harness-contract-def}.
+
+\paragraph{Reconcile before issuing.}
+Suppose two pages contain the same posting of $+100$ and a distinct reversal of $-20$. An exact repeat of the posting key and payload in one snapshot counts once. The reversal survives. A draft showing $180$ fails even if the layout is perfect. The Harness requires complete pagination, links to both distinct entries and agreement with an independent control of $80$. A conflicting duplicate or an unexplained difference suspends issuance. If the reporting period cuts across a week, rebuild the schedule from dated entries. A weekly total alone cannot identify the split.
+
+\paragraph{Repair without weakening the test.}
+Log the first failed check and the proposed change to the prompt, binding, arguments or plan. Hold the model and budget fixed during each repair comparison. Revalidate affected dependencies after a model, adapter, rule or permission change. An old receipt documents a past read. It confers no current authority. Replay the retained and target tests on held-out fixtures before promotion. Check current authority at each read and release. Require all mandatory $K$, $M$ and $N$ checks to pass, enforce $B$ and verify the absence of $X$ effects. Record attempted violations separately. On comparable $K$ cases report source passes lost ($n_{10}$) and failures recovered ($n_{01}$). Gains cannot excuse a lost mandatory case. Missing source evidence leaves the paired comparison unresolved. Report verified deliveries over all assigned delivery cases and score required refusals separately. This proposed release test supplies no new evidence for P1.
 
 \subsection{Dispute and Escalation}
 

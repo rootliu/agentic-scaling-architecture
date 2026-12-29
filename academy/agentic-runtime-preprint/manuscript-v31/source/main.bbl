@@ -63,6 +63,13 @@ Jeffrey Dean and Luiz~Andre Barroso.
 \newblock The tail at scale.
 \newblock {\em Communications of the ACM}, 56(2):74--80, 2013.
 
+\bibitem{deepseekToolCalls}
+{DeepSeek}.
+\newblock Tool calls.
+\newblock {DeepSeek API} Docs,
+  \url{https://api-docs.deepseek.com/guides/tool_calls/}.
+\newblock Accessed December 29, 2026.
+
 \bibitem{dong2026deltabox}
 Yunpeng Dong, Jingkai He, Shiqi Liu, Yuze Hou, Dong Du, Zhonghu Xu, Si~Yu,
   Baochuan Yang, Yubin Xia, and Haibo Chen.
@@ -254,6 +261,13 @@ Jason Mars and Lingjia Tang.
   via sensible co-locations.
 \newblock In {\em Proceedings of the 44th Annual IEEE/ACM International
   Symposium on Microarchitecture}, pages 248--259, 2011.
+
+\bibitem{msCopilotConnectors}
+{Microsoft}.
+\newblock Use {Power Platform} connectors as tools in {Copilot Studio} agents.
+\newblock Microsoft Learn,
+  \url{https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-connectors}.
+\newblock Accessed December 29, 2026.
 
 \bibitem{miller2003capability}
 Mark~S. Miller, Ka-Ping Yee, and Jonathan~S. Shapiro.
