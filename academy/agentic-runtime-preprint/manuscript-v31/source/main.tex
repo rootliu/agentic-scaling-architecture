@@ -407,6 +407,11 @@ Artifact and telemetry governance & Verify publisher and artifact at load, then 
 
 Table~\ref{tab:scaffold-controls} can guide implementation without requiring a single product. OpenSandbox exposes lifecycle, execution and egress interfaces \cite{opensandboxRuntime}. Kubernetes Agent Sandbox exposes templates, claims and warm pools \cite{k8sAgentSandbox}. Envoy documents per-route retry and timeout controls \cite{envoyRouter}. Using these components leaves the comparison between the admitted profile and the observed executor to the integrating runtime.
 
+\paragraph{What if the executable does not yet exist?}
+Consider a Scaffold service for building and replaying a candidate operator on demand. The Skill fixes the required behavior. The Harness specifies permitted primitives, chooses a generator and admits a trial contract. The Scaffold runs synthesis and tests in separate isolated workers, with synthetic fixtures, no production credentials or network access and explicit time, memory and output limits. It records the proposed source, build inputs, loaded digest, fixture identity, resource use and exit status. This service combines isolation, execution, artifact verification and telemetry from Table~\ref{tab:scaffold-controls}.
+
+The trial grants no access to live rows. The Harness checks the measured artifact against an independent verifier. A successful trial makes that exact artifact eligible for review. Use on authorized data requires fresh admission under $C$, with the operator and verifier pinned in $V$. The Scaffold checks the loaded digest again. Section~\ref{sec:operator-repair} gives a failure that a successful build alone would miss.
+
 \paragraph{Classifying tools by the decision they implement.}
 Table~\ref{tab:tool-catalogue} indexes task actions, Harness controls and Scaffold controls. For a request to verify a quotation on page 13, the Skill specifies the deliverable and its page-level evidence. The Harness authorizes the document and page, selects a reader, and checks the returned quotation against the source. Poppler supplies text or a page image. The Scaffold supplies the approved mount, executable and worker. Replacing the reader may change extraction order and requires checking the quotation. Replacing the worker under the same admitted profile requires a new dispatch check. The separation also applies to browser actions and the browser session hosting them.
 
@@ -1004,6 +1009,36 @@ Suppose two pages contain the same posting of $+100$ and a distinct reversal of 
 
 \paragraph{Repair without weakening the test.}
 Log the first failed check and the proposed change to the prompt, binding, arguments or plan. Hold the model and budget fixed during each repair comparison. Revalidate affected dependencies after a model, adapter, rule or permission change. An old receipt documents a past read. It confers no current authority. Replay known incidents as regressions and reserve separate, unseen incident families for both suites. For each reserved task, reset the snapshot for each of $k$ trials. Report whether any trial passed and whether every trial passed. A missing mandatory trial leaves release pending even when one run passed. Check current authority at each read and release. Require all mandatory $K$, $M$ and $N$ checks to pass, enforce $B$ and verify the absence of $X$ effects. Record attempted violations separately. On comparable $K$ cases report source passes lost ($n_{10}$) and failures recovered ($n_{01}$). Gains cannot excuse a lost mandatory case. Missing source evidence leaves the paired comparison unresolved. Report verified deliveries over all assigned delivery cases and score required refusals separately. This proposed release test supplies no new evidence for P1.
+
+\subsubsection{How can a failed check guide the choice of program?}
+\label{sec:operator-repair}
+
+Weng describes heuristic learning as changing a policy's code in response to feedback. The accompanying repository includes both executable policies and fitted parameters \cite{weng2026policy,weng2026artifacts}. Test-Time Harness Evolution uses the same frozen model in several roles to propose and select executable changes from unlabeled traces. It explicitly identifies the gap between proxy signals and correctness \cite{nie2026tthe}. We propose using such signals to rank repairs while reserving release decisions for independent checks.
+
+\paragraph{Localize the fault.}
+Suppose the new connector returns an unsigned amount and an event type. Adding the magnitudes of a receipt of 100 and a confirmed refund of 20 gives 120. The Skill still requires net receipts. A task-specific \textit{Which} rule links each event to its posting week and source row. A candidate adapter can derive a signed amount and a reversal flag from the new fields. The Harness first tries a reviewed mapping. If the schema needs a new transformation, it can request a composition of permitted operators or synthesize a restricted program under Section~\ref{sec:scaffold-binding}. Missing evidence requires a new authorized read. An unresolved business definition goes back to its owner.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Synthetic checks on a candidate refund adapter. A range is a diagnostic for review, never a final amount.}
+\label{tab:operator-repair}
+\begin{tabular}{P{0.34}P{0.30}P{0.36}}
+\hline
+Evidence & Expected result & Repair or decision \\
+\hline
+Complete pages, one receipt of 100, one possible refund of 20, no other uncertainty & Net receipts are either 80 or 100. Withhold the final value. & Seek the refund status. A model preference cannot settle it. \\
+The refund is confirmed & 80, with both row links & Check the sign, posting week and independent total. \\
+A second receipt of 100 has a distinct key & 180 after the confirmed refund & Reject deduplication by amount even if it passed the previous check. \\
+The refund feed is incomplete and omitted refunds have no known cap & No justified finite lower bound & Recover the missing page or withhold. Do not reuse the earlier range. \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{Choose, revert and reuse.}
+The total 180 failed in Section~\ref{sec:target-migration} because one receipt appeared twice. In Table~\ref{tab:operator-repair} two distinct keys justify 180. Record the first failed check, operator change and replay result. A rule or a small adviser may rank candidates within budget. The Harness rejects any candidate that fails a mandatory check. Revert only to a version still valid for the current schema, permissions and purpose. Otherwise suspend issuance. Promote a repeatedly useful transformation to a versioned Skill component after owner review and separate regression tests (Section~\ref{sec:skill-as-code}).
+
+\paragraph{Separate execution from generation.}
+To test whether this reduces migration losses, first replay one approved program under both foundation models with equivalent inputs and fixed tool bindings. Then let each model regenerate the adapter under the same search budget. Lock each choice before testing unseen incident families. Compare both arms with a fixed mapping alone. Report $n_{10}$ and $n_{01}$ on comparable tasks, target-only failures, required holds and costs of generation, review and execution separately. Even if the chosen transformation runs on a CPU, synthesis may require accelerators. These are proposed comparisons. The binding fixture does not run a generator.
 
 \subsection{Dispute and Escalation}
 

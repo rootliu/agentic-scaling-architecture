@@ -281,6 +281,13 @@ Mark~S. Miller, Ka-Ping Yee, and Jonathan~S. Shapiro.
   post-training with routing harness.
 \newblock arXiv:2609.08183v1, 2026.
 
+\bibitem{nie2026tthe}
+Jun Nie, Yonggang Zhang, Jun Song, Qianshu Cai, Dahai Yu, Yike Guo, Xinmei
+  Tian, and Bo~Han.
+\newblock {TTHE}: Test-time harness evolution.
+\newblock arXiv preprint, \url{https://arxiv.org/abs/2607.08124v3}, 2026.
+\newblock Version 3, November 4.
+
 \bibitem{ning2026codeharness}
 Xuying Ning, Katherine Tieu, Dongqi Fu, Tianxin Wei, Zihao Li, Yuanchen Bei,
   Jiaru Zou, Mengting Ai, et~al.
@@ -412,6 +419,20 @@ Yanze Wang, Pengfei Yao, Tianyi Sun, Chuanrui Hu, Yan Xiao, Yunyun Han, Yifan
 \newblock Skillcorpus: Consolidating and evaluating the open skill ecosystem
   for real-world llm agents.
 \newblock {\em arXiv preprint arXiv:2607.15557}, 2026.
+
+\bibitem{weng2026policy}
+Jiayi Weng.
+\newblock Beating neural nets with code.
+\newblock Technical blog,
+  \url{https://trinkle23897.github.io/beating-neural-nets/}, 2026.
+\newblock December 24.
+
+\bibitem{weng2026artifacts}
+Jiayi Weng.
+\newblock {Trinkle23897/beating-neural-nets}.
+\newblock Software repository,
+  \url{https://github.com/Trinkle23897/beating-neural-nets}, 2026.
+\newblock Revision \texttt{0a8b311}.
 
 \bibitem{xie2024osworld}
 Tianbao Xie, Danyang Zhang, Jixuan Chen, Xiaochuan Li, Siheng Zhao, Ruisheng
